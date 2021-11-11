@@ -1,3 +1,7 @@
+**🎉 这个功能不依赖 API，所以在 Codeforces 关停 API 的时候也不会炸！**
+
+**⚠ 这个功能依赖网页爬取，所以在 Codeforces 炸了的时候将会无法使用，在开启了重定向后需要去设置界面进行重定向验证。**
+
 ![GGQ0_5MH8MXNM_IFYC_O6_H.png](https://i.loli.net/2021/11/11/qMOUehJEpRo6yIZ.png)
 
 题目界面可以说是 CCHv2 的一个亮点。你可以通过三个方式打开这个界面：
