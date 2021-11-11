@@ -18,7 +18,7 @@ VS Code 需要安装插件才可以支持此功能。你需要前往[这里]([Co
 
 Sublime Text 中也有类似的插件，叫做 CppFastOlympicCoding。你可以在 Package Control 中下载这个插件。但是这个插件本身没有接收传入数据的功能，所以我将网上一位大佬的代码经过修改后，写了一个适配 Sublime Text 的数据接收插件。这个插件需要使用 12345 作为端口，所以**请务必记得加入到设置中**。
 
-目前这个插件储存在[洛谷题目仓库]([U173674 Codeforces Contest Helper ver 2.0 Repo in Luogu - 洛谷 | 计算机科学教育新生态](https://www.luogu.com.cn/problem/U173674))中，前往附件即可下载。题目描述中放置的就是专门为 C++ 选手准备的配置方案，在这里也放出来。
+目前这个插件储存在[U173674 Codeforces Contest Helper ver 2.0 Repo in Luogu - 洛谷 | 计算机科学教育新生态](https://www.luogu.com.cn/problem/U173674)中，前往附件即可下载。题目描述中放置的就是专门为 C++ 选手准备的配置方案，在这里也放出来。
 
 ---
 
