@@ -8,7 +8,7 @@
 
 目前来说，直接支持这个插件的编辑器中最流行的便是 CP Editor。在下载之后，只需要前往设置界面打开 Competitive Companion 插件，就可以直接传输数据，无需配置。因为 CP Editor 的端口为默认端口，所以你不需要对设置进行更改。 CP Editor 在获取完毕后会打开一个新的标签页，其中自动填入了这道题目的数据。
 
-VS Code 需要安装插件才可以支持此功能。你需要前往[这里](https://marketplace.visualstudio.com/items?itemName=DivyanshuAgrawal.competitive-programming-helper#:~:text=Competitive Programming Helper (cph) This extension allows you,solutions directly with the click of a button!)下载插件 `Competitive Programming Helper (cph)`。下载之后，打开 VS Code，新建一个文件夹并且拖到 VS Code 让它打开，然后就可以准备传输数据了。在此之前，建议先前往插件的扩展设置（在扩展页面进入这个插件的介绍页，就可以找到设置齿轮了），在里面提前设置好默认语言和模板代码。
+VS Code 需要安装插件才可以支持此功能。你需要前往[这里](https://marketplace.visualstudio.com/items?itemName=DivyanshuAgrawal.competitive-programming-helper)下载插件 `Competitive Programming Helper (cph)`。下载之后，打开 VS Code，新建一个文件夹并且拖到 VS Code 让它打开，然后就可以准备传输数据了。在此之前，建议先前往插件的扩展设置（在扩展页面进入这个插件的介绍页，就可以找到设置齿轮了），在里面提前设置好默认语言和模板代码。
 
 ![L969L2D3B3A_D~`BR@YTNJJ.png](https://i.loli.net/2021/11/11/h7tTJpe2V9BMlRm.png)
 
