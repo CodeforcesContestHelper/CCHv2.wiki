@@ -8,7 +8,7 @@
 
 目前来说，直接支持这个插件的编辑器中最流行的便是 CP Editor。在下载之后，只需要前往设置界面打开 Competitive Companion 插件，就可以直接传输数据，无需配置。因为 CP Editor 的端口为默认端口，所以你不需要对设置进行更改。 CP Editor 在获取完毕后会打开一个新的标签页，其中自动填入了这道题目的数据。
 
-VS Code 需要安装插件才可以支持此功能。你需要前往[这里]([Competitive Programming Helper (cph) - Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=DivyanshuAgrawal.competitive-programming-helper#:~:text=Competitive Programming Helper (cph) This extension allows you,solutions directly with the click of a button!)下载插件 `Competitive Programming Helper (cph)`。下载之后，打开 VS Code，新建一个文件夹并且拖到 VS Code 让它打开，然后就可以准备传输数据了。在此之前，建议先前往插件的扩展设置（在扩展页面进入这个插件的介绍页，就可以找到设置齿轮了），在里面提前设置好默认语言和模板代码。
+VS Code 需要安装插件才可以支持此功能。你需要前往[这里](https://marketplace.visualstudio.com/items?itemName=DivyanshuAgrawal.competitive-programming-helper#:~:text=Competitive Programming Helper (cph) This extension allows you,solutions directly with the click of a button!)下载插件 `Competitive Programming Helper (cph)`。下载之后，打开 VS Code，新建一个文件夹并且拖到 VS Code 让它打开，然后就可以准备传输数据了。在此之前，建议先前往插件的扩展设置（在扩展页面进入这个插件的介绍页，就可以找到设置齿轮了），在里面提前设置好默认语言和模板代码。
 
 ![L969L2D3B3A_D~`BR@YTNJJ.png](https://i.loli.net/2021/11/11/h7tTJpe2V9BMlRm.png)
 
@@ -18,7 +18,7 @@ VS Code 需要安装插件才可以支持此功能。你需要前往[这里]([Co
 
 Sublime Text 中也有类似的插件，叫做 CppFastOlympicCoding。你可以在 Package Control 中下载这个插件。但是这个插件本身没有接收传入数据的功能，所以我将网上一位大佬的代码经过修改后，写了一个适配 Sublime Text 的数据接收插件。这个插件需要使用 12345 作为端口，所以**请务必记得加入到设置中**。
 
-目前这个插件储存在[U173674 Codeforces Contest Helper ver 2.0 Repo in Luogu - 洛谷 | 计算机科学教育新生态](https://www.luogu.com.cn/problem/U173674)中，前往附件即可下载。题目描述中放置的就是专门为 C++ 选手准备的配置方案，在这里也放出来。
+目前这个插件储存在[洛谷题目仓库](https://www.luogu.com.cn/problem/U173674)中，前往附件即可下载。题目描述中放置的就是专门为 C++ 选手准备的配置方案，在这里也放出来。
 
 ---
 
