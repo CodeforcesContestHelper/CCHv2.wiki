@@ -2,7 +2,7 @@
 
 **⚠ 这个功能依赖网页爬取，所以在 Codeforces 炸了的时候将会无法使用，在开启了重定向后需要去设置界面进行重定向验证。**
 
-![GGQ0_5MH8MXNM_IFYC_O6_H.png](https://i.loli.net/2021/11/11/qMOUehJEpRo6yIZ.png)
+![00__N~_7C_@_L`RAU3_T_QW.png](https://i.loli.net/2021/11/11/fUQdwSv1PJjOnlo.png)
 
 题目界面可以说是 CCHv2 的一个亮点。你可以通过三个方式打开这个界面：
 
@@ -16,7 +16,7 @@
 
 在添加后，题目将会以单个元素进行显示，而比赛将会把所有题目放在一个“文件夹”类的可折叠元素中，在打开多场比赛的时候就可以把不重要的比赛进行折叠。
 
-![SBO_5NTDK_2MAP_K_`8_OXT.png](https://i.loli.net/2021/11/11/PSTC5whmGsQvZdD.png)
+![Z1FH4RMPSH3_X1S__9EX61S.png](https://i.loli.net/2021/11/11/cHrxFmdfQoLisBj.png)
 
 在题目界面中，我们对默认的 CSS 进行了适当的微调，并且加入了 KaTeX 复制插件，防止复制的时候出现乱码。你也可以点击每个模块的“复制信息”按钮把大体内容复制，然后就可以放在翻译软件了。
 
