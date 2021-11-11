@@ -1,6 +1,6 @@
 **⚠ 这个功能依赖 API，所以在 Codeforces 关停 API 的时候将会无法使用。**
 
-**⚠ 这个功能的“好友”部分需要你进行 API Key 的配置。**
+**⚠ 这个功能的“好友”部分需要你进行 API Key 的配置。请前往 Codeforces 网址，在个人的设置界面中找到 API，随后进入并且创建一对新的 API Key，然后填写到设置界面中开启。**
 
 ![HD6L4G_NG5__SVL_DV__XWY.png](https://i.loli.net/2021/11/11/zqHojAnlRNFmi6a.png)
 
