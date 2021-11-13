@@ -27,7 +27,7 @@ Sublime Text 中也有类似的插件，叫做 CppFastOlympicCoding。你可以�
 
 1. 利用 Package Control 安装 CppFastOlympicCoding。按 Ctrl+Shift+P，输入 FastOlympicCoding 后找到 Open Settings，打开后在右方输入：
 
-```
+```json
 { 
   "lint_enabled": false, 
   "close_sidebar": false, 
@@ -37,7 +37,7 @@ Sublime Text 中也有类似的插件，叫做 CppFastOlympicCoding。你可以�
 
 2. 安装 sublimelinter 和 sublimelinter-gcc，然后输入 sublimelinter settings，打开后在右边加入以下内容，然后调整 gcc  / g++ 版本。
 
-```
+```json
 {
     "linters":
     {
