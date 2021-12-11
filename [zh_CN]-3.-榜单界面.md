@@ -17,3 +17,5 @@
 ![ITGU_0U_JPQI_MS5_SI_K~4.png](https://i.loli.net/2021/11/15/zZwbAu8cB3FNk1h.png)
 
 点击用户名称会打开介绍页面。其中，你可以点击“个人信息”在简介页面打开其用户信息，也可以点击“追踪状态”跳转到个人界面查看这场比赛中这个用户的表现。
+
+![__YHO_O_RVEC0M_`6BA@R11.png](https://s2.loli.net/2021/12/11/L258CtqHpf7cAIM.png)
